@@ -7,6 +7,6 @@ export default defineAppConfig({
   },
   site: {
     title: 'Rocket Place',
-    repository: 'https://github.com/fayouz/rocket-place',
+    repository: 'https://github.com/loussatech/rocket-place',
   },
 })
