@@ -1,6 +1,6 @@
 # Rocket Place
 
-Gestion de **lieux** (logements, locaux, terrains…), utilisable sans aucun PMS, sur la stack des briques Rocket. Socle commun : [rocket-core](https://github.com/fayouz/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n'est pas ici. Dérivé de rocket-pms (dont il reprend le socle domotique/serrures/documents), sans le PMS (pas de réservations Lodgify).
+Gestion de **lieux** (logements, locaux, terrains…), utilisable sans aucun PMS, sur la stack des briques Rocket. Socle commun : [rocket-core](https://github.com/loussatech/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n'est pas ici. Dérivé de rocket-pms (dont il reprend le socle domotique/serrures/documents), sans le PMS (pas de réservations Lodgify).
 
 ## Repères
 - `app_id` `place`, jetons d'application `rpl_…`, ports front 3900 · api 8900 · docs 3901.

@@ -1,5 +1,5 @@
 parameters:
-    env(UPDATE_REPOSITORY): 'fayouz/rocket-place'
+    env(UPDATE_REPOSITORY): 'loussatech/rocket-place'
     env(ROCKET_CLOUD_URL): ''
     env(ROCKET_MAILER_URL): ''
     env(ROCKET_MAILER_MAILBOX): ''

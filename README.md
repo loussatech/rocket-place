@@ -1,6 +1,6 @@
 # Rocket Place
 
-Gestion de **lieux** (logements, locaux, terrains…), utilisable sans aucun PMS : **lieux** (nom, adresse, couleur, coordonnées), **connecteurs/domotique** pluggables (Homey, Home Assistant, Nuki, Rocket Cloud, service web), **serrures connectées** (état, batterie, historique) avec des **autorisations d'accès** génériques (code clavier temporaire, planifié puis envoyé sur action explicite), **documents** par lieu dans Rocket Cloud, un **stock de consommables/équipement** par lieu et le **ménage** (tâches par lieu, checklist, photos, relevés de stock ; créables par un PMS). Brique du Middleware Rocket, sur le socle [rocket-core](https://github.com/fayouz/rocket-core).
+Gestion de **lieux** (logements, locaux, terrains…), utilisable sans aucun PMS : **lieux** (nom, adresse, couleur, coordonnées), **connecteurs/domotique** pluggables (Homey, Home Assistant, Nuki, Rocket Cloud, service web), **serrures connectées** (état, batterie, historique) avec des **autorisations d'accès** génériques (code clavier temporaire, planifié puis envoyé sur action explicite), **documents** par lieu dans Rocket Cloud, un **stock de consommables/équipement** par lieu et le **ménage** (tâches par lieu, checklist, photos, relevés de stock ; créables par un PMS). Brique du Middleware Rocket, sur le socle [rocket-core](https://github.com/loussatech/rocket-core).
 
 | Dossier | Stack |
 |---|---|
@@ -75,8 +75,8 @@ Publiées par la CI (workflow réutilisable `docker-images.yml` de rocket-core) 
 
 | Image | Contenu |
 | --- | --- |
-| `ghcr.io/fayouz/rocket-place-api` | API Symfony + worker (FrankenPHP Alpine, `composer --no-dev`, opcache, cible `prod` de `backend/Dockerfile`) |
-| `ghcr.io/fayouz/rocket-place-front` | Front Nuxt (`.output` seul, `node:22-alpine`, utilisateur `node`, cible `prod` de `frontend/Dockerfile`) |
+| `ghcr.io/loussatech/rocket-place-api` | API Symfony + worker (FrankenPHP Alpine, `composer --no-dev`, opcache, cible `prod` de `backend/Dockerfile`) |
+| `ghcr.io/loussatech/rocket-place-front` | Front Nuxt (`.output` seul, `node:22-alpine`, utilisateur `node`, cible `prod` de `frontend/Dockerfile`) |
 
 - Tags : `vX.Y.Z`, `X.Y.Z`, `X.Y`, `latest` (dernier tag) et `sha-<commit>` ; multi-arch `linux/amd64` + `linux/arm64` ; labels OCI (source, version, révision), SBOM et provenance.
 - Sur les PR et branches : build `linux/amd64` de validation + tests de fumée, jamais poussé.
